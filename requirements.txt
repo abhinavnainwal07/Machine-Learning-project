@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+pillow
+scikit-learn
+lightgbm
+torch
+numba
+pyarrow
+joblib
+jupyter
