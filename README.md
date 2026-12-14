@@ -1,2 +1,2 @@
 # Machine-Learning-project
-ML projects covering tabular regression and rice image classification.
+ML project covering tabular regression and rice image classification.
