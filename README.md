@@ -2,7 +2,7 @@
 
 This repository contains two Machine Learning projects developed as part of my Introduction to Machine Learning (IML) coursework.
 
-The projects explore different machine learning approaches, including tabular sequence forecasting and image classification. Both projects focus on feature engineering, model development, validation strategies and performance evaluation under given constraints.
+The projects explore different machine learning approaches, including tabular sequence forecasting and image classification. Both projects focus on feature engineering, model development, validation strategies & performance evaluation under given constraints.
 
 ## Projects
 
